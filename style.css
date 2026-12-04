@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Outfit:wght@100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+:root {
+    --background: #111214;
+    --surface: #191B1F;
+    --border: #30343A;
+
+    --heading: #63B3FF;
+    --text: #D0D3DA;
+    --muted: #9299A5;
+    
+    --blue: #5865F2;
+    --red: #FF7777;
+    --link: #A8CFFF;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: "Fira Code", monospace;
+    max-width: 43rem;
+    margin: auto;
+}
+
+main {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+
+h1 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+h1, h2, h3 {
+    color: var(--heading);
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+
+hr {
+    border-color: var(--border);
+}
+
+.dc:hover {
+    color: var(--blue);
+}
+
+.yt:hover {
+    color: var(--red);
+}
+
+.discord {
+    list-style: none;
+}
+
+.youtube {
+    list-style: none;
+}
