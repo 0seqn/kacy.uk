@@ -7,17 +7,24 @@
 }
 
 :root {
-    --background: #111214;
-    --surface: #191B1F;
-    --border: #30343A;
+    --background: #11100D;
+    --surface: #1C1A16;
+    --border: #39342B;
 
-    --heading: #63B3FF;
-    --text: #D0D3DA;
-    --muted: #9299A5;
-    
+    --heading: #FFBB66;
+    --text: #D8D0C3;
+    --muted: #999184;
+
+    --green: #A5CC79;
+    --orange: #E98C66;
+
     --blue: #5865F2;
-    --red: #FF7777;
-    --link: #A8CFFF;
+    --youtube: #FF0000;
+    --mutedblue: #83A9D1;
+    --purple: #9D4EDD;
+    --grey: #A0A6AD;
+    --crimson: #FF3B4F;
+    --blueteam: #4DA3FF;
 }
 
 body {
@@ -61,7 +68,7 @@ hr {
 }
 
 .yt:hover {
-    color: var(--red);
+    color: var(--youtube);
 }
 
 .discord {
@@ -70,4 +77,48 @@ hr {
 
 .youtube {
     list-style: none;
+}
+
+.bullet {
+    list-style: inside;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.bullet .bullet {
+    margin-top: 0.5rem;
+    margin-left: 2rem;
+}
+
+.dc {
+    color: none;
+}
+
+.green {
+    color: var(--green);
+}
+
+.orange {
+    color: var(--orange);
+}
+
+.mutedblue {
+    color: var(--mutedblue);
+}
+
+.purple {
+    color: var(--purple);
+}
+
+.grey {
+    color: var(--grey);
+}
+
+.crimson {
+    color: var(--crimson);
+}
+
+.blueteam {
+    color: var(--blueteam);
 }
